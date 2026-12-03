@@ -1,7 +1,7 @@
 name: Python CI Pipeline
 
 on:
-   push: :
+   push:
      branches: [main]
 
    pull_request:
