@@ -3,9 +3,8 @@ import sys
 
 def test_hello():
     result = subprocess.run(
-       [sys.executable , "hellomsg.py"],
-       capture_output = True,
-       text=True
+        ["python", "hello.py"],
+        capture_output=True,
+        text=True,
     )
-
-   assert result.stdout.strip() == "Hello,Starting my Python - Git Task here"
+    assert result.stdout.strip() == "Hello,Starting my Python - Git Task here"
