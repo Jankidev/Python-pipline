@@ -9,4 +9,4 @@ def test_hello();
   )
 
 assert result.returncode ==0
-assert result.stdout.strip() == "
+assert result.stdout.strip() == "Hello,Starting my Python - Git Task here"
