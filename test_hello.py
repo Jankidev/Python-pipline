@@ -1,10 +1,12 @@
 import subprocess
+import sys
 
 def test_hello();
   result = subprocess.run(
-    ["python" , "hellomsg.py"],
+    [sys.executable , "hellomsg.py"],
     capture_output = True,
     text=True
   )
 
-assert result.stdout.strip() == "Hello,Starting my Python - Git Task here""
+assert result.returncode ==0
+assert result.stdout.strip() == "
