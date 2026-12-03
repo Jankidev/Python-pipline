@@ -1,0 +1,10 @@
+import subprocess
+
+def test_hello();
+  result = subprocess.run(
+    ["python" , "hellomsg.py"],
+    capture_output = True,
+    text=True
+  )
+
+assert result.stdout.strip() == "Welcome to Python!"
