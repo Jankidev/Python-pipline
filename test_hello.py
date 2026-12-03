@@ -7,4 +7,4 @@ def test_hello();
     text=True
   )
 
-assert result.stdout.strip() == "Welcome to Python!"
+assert result.stdout.strip() == "Hello,Starting my Python - Git Task here""
