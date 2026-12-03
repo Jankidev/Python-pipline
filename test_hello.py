@@ -1,7 +1,7 @@
 import subprocess
 import sys
 
-def test_hello();
+def test_hello():
   result = subprocess.run(
     [sys.executable , "hellomsg.py"],
     capture_output = True,
